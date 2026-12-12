@@ -1,0 +1,6 @@
+{
+  "name": "Community Lost and Found Information System",
+  "description": "Centralized lost and found platform developed by CSE students of Basaveshwar Engineering College, Bagalkote for reporting, matching, verifying, and recovering belongings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
